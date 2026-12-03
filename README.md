@@ -8,7 +8,7 @@
 
 ## Installation
 
-Snapline 0.9.1 is an early release. Downloads for both platforms are paused while I investigate antivirus alerts. [Release status](https://github.com/dmitryjs/snapline/releases/tag/desktop-1)
+The 0.9.1 release page currently provides source code only. [View release](https://github.com/dmitryjs/snapline/releases/tag/desktop-1)
 
 | Edition | Compatibility | Package |
 | --- | --- | --- |
